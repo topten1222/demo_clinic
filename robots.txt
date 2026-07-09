@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /thank-you.html
+
+# TODO: เปลี่ยนเป็นโดเมนจริงหลังผูก custom domain
+Sitemap: https://clinic-by-aaa.vercel.app/sitemap.xml
